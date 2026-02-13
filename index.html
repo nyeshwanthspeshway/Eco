@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EcoBloom - Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style-core.css">
+  <link rel="stylesheet" href="css/style-vivek.css">
+
+  <!-- Login Check -->
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.replace("login.html");
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Header/Navbar -->
+  <header class="eb-header">
+    <div class="header-content">
+      <h1 class="logo">🌿 EcoBloom</h1>
+      <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="contactus.html">Contact</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <main class="eb-container">
+    <section class="intro-section">
+      <h2>Welcome to EcoBloom</h2>
+      <p>
+        EcoBloom is more than just an online store — it’s a movement toward
+        conscious living. Discover eco-friendly, reusable, and zero-waste
+        products that help reduce plastic and protect our planet.
+      </p>
+    </section>
+
+    <section class="cta-section">
+      <a href="products.html" class="btn-primary">
+        Shop Eco Products 🌱
+      </a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-bottom">
+      <p>&copy; 2026 EcoBloom. All rights reserved. | Made with 💚 for the planet</p>
+    </div>
+  </footer>
+
+</body>
+</html>

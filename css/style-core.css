@@ -1,0 +1,227 @@
+/* ====================================
+   GLOBAL
+==================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(to bottom, #a8e6a3, #4caf50);
+  background-attachment: fixed;
+  color: #1f2933;
+}
+
+/* ====================================
+   TOP NAVIGATION
+==================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.top-nav {
+    background: linear-gradient(to right, #2e7d32, #4caf50);
+    padding: 12px;
+    text-align: center;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    transition: color 0.3s;
+}
+
+.top-nav a:hover {
+    text-decoration: underline;
+    color: #fffde7;
+}
+
+
+/* ====================================
+   HEADER
+==================================== */
+.eb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background-color: #e8f5e9;
+}
+
+.cart-link {
+  text-decoration: none;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.cart-link:hover {
+  text-decoration: underline;
+}
+
+/* ====================================
+   FORMS (LOGIN / SIGNUP / CONTACT)
+==================================== */
+form {
+  background: white;
+  padding: 20px;
+  width: 320px;
+  margin: 30px auto;
+  border-radius: 8px;
+  border: 2px solid #4caf50;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+input,
+textarea {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #c8e6c9;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* ====================================
+   TEXT STYLES
+==================================== */
+p {
+  margin: 20px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.login-link {
+  color: blue;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+.intro-text {
+  max-width: 800px;
+  margin: 15px auto;
+  line-height: 1.6;
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* ====================================
+   PRODUCTS SECTION
+==================================== */
+.eb-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section-title {
+  margin: 25px 0;
+  font-size: 22px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #c8e6c9;
+  transition: 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.product-price {
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 8px 15px;
+  background-color: #2e7d32;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* ====================================
+   CONTACT PAGE
+==================================== */
+#contactMsg {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.contact-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.contact-link a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-link a:hover {
+  text-decoration: underline;
+}
+/* ============================= */
+/* AUTH SWITCH LINK */
+/* ============================= */
+.auth-switch {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+.auth-switch a {
+  color: #4CAF50;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}

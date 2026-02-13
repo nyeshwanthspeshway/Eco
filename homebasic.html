@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoBloom</title>
+<link rel="stylesheet" href="css/style-core.css">
+<link rel="stylesheet" href="css/style-vivek.css">
+
+  <script>
+    // Redirect users to signup page
+    window.location.replace("signup.html");
+  </script>
+</head>
+<body>
+  <header class="eb-header">
+    <div class="header-content">
+        <h1 class="logo">🌿 EcoBloom</h1>
+        <nav class="top-nav">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="contactus.html">ContactUs</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+</header>
+<script>
+    const navLinks = document.querySelectorAll('.top-nav a');
+    const currentPage = window.location.pathname.split("/").pop();
+
+    navLinks.forEach(link => {
+        if (link.getAttribute("href") === currentPage) {
+            link.classList.add("active");
+        }
+    });
+</script>
+
+</body>
+</html>
